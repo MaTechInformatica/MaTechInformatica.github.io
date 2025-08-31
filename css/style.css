@@ -1,0 +1,59 @@
+/* Importa a fonte do Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+/* Define a fonte principal para a página */
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Estilização da Seção Hero (Principal) */
+.hero-section {
+    position: relative;
+    min-height: 80vh; /* Ocupa 80% da altura da tela */
+    padding: 6rem 0;
+    
+    /* IMAGEM DE FUNDO - Substitua o link por uma imagem sua! */
+    /* Sugestão: use imagens de sites como Pexels, Unsplash ou Freepik */
+    background: 
+        linear-gradient(rgba(15, 23, 42, 0.7), rgba(15, 23, 42, 0.7)), /* Overlay escuro para legibilidade */
+        url('https://images.pexels.com/photos/1779487/pexels-photo-1779487.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1');
+    
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Estilo para os ícones da seção de diferenciais */
+.feature-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 4rem;
+    height: 4rem;
+    border-radius: 50%;
+    font-size: 2rem;
+}
+
+/* ================================================ */
+/* ESTILOS PARA A SEÇÃO DE CONTATO                  */
+/* ================================================ */
+
+/* Estilo base para os cards de contato */
+.contact-card {
+    background-color: #ffffff;
+    border: 1px solid #dee2e6;
+    border-radius: 0.5rem;
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+/* Efeito de "levantar" o card ao passar o mouse */
+.contact-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1);
+}
+
+/* Remove o sublinhado padrão dos links */
+.contact-link {
+    text-decoration: none;
+    color: inherit; /* Herda a cor do texto do elemento pai */
+}
